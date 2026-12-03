@@ -1,3 +1,7 @@
+@font-face{font-family:'Bricolage Grotesque';font-style:normal;font-weight:800;font-display:swap;src:url(/assets/fonts/bricolage-800.woff2) format('woff2')}
+@font-face{font-family:'Figtree';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/figtree-400.woff2) format('woff2')}
+@font-face{font-family:'Figtree';font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/figtree-400.woff2) format('woff2')}
+@font-face{font-family:'Figtree';font-style:normal;font-weight:800;font-display:swap;src:url(/assets/fonts/figtree-400.woff2) format('woff2')}
 
 :root{--night:#241B3A;--dusk:#352A5C;--dusk2:#4A3A7A;--peach:#FF8F6B;--peach2:#E5683F;--sun:#FFD27A;--mint:#CDEDE0;--mint2:#E9F7F0;--paper:#FFFBF6;--cream:#F5EDE2;--ink:#1D1830;--mute:#5A5470;--line:#E3D9CB;
 --disp:"Bricolage Grotesque","Arial Black",system-ui,sans-serif;--sans:"Figtree",system-ui,sans-serif;--wrap:1160px}
